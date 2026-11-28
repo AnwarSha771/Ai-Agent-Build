@@ -13,6 +13,7 @@ Run a structured multi-version release & bug-fix intelligence audit across local
      ```bash
      python .agents/skills/release-audit/scripts/version_chain.py ./releases
      ```
+     (On Windows if `python` hits the `WindowsApps` Store stub, run `powershell -NoProfile -ExecutionPolicy Bypass -File .agents/skills/release-audit/scripts/version_chain.ps1 ./releases`.)
    - For GitHub repositories, use GitHub MCP tools to list all releases and tags and sort them strictly by semantic version (`vX.Y.Z`).
 
 3. **Inspect Every Version Sequentially**

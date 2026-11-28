@@ -32,6 +32,12 @@ Run the semantic version helper script first so versions such as `v0.0.10` sort 
 python .agents/skills/release-audit/scripts/version_chain.py ./releases
 ```
 
+On Windows environments where `python` points to the Microsoft Store `WindowsApps` stub, run the included PowerShell wrapper instead:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .agents/skills/release-audit/scripts/version_chain.ps1 ./releases
+```
+
 Optionally pass `--from <base>` and `--to <target>` (or `--json` for structured output). Inspect **every** listed file in the exact printed order.
 
 ### GitHub Resources (via GitHub MCP)
